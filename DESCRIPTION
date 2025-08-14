@@ -1,0 +1,23 @@
+Package: HiDimCens
+Type: Package
+Title: High-Dimensional Feature Selection for Interval-Censored Data
+Version: 1.0.0
+Date: 2025-02-10
+Authors@R: c(
+    person(given = "Daewoo", family = "Pak", email = "dpak@yonsei.ac.kr", role = c("aut", "cre")),
+    person(given = "Chenxi", family = "Li", email = "cli@msu.edu", role = c("aut"))
+    )
+Maintainer: Daewoo Pak <dpak@yonsei.ac.kr>
+Description: Implements variable selection methods for the Cox proportional  
+    hazards model with interval-censored data in an ultra-high dimensional  
+    setting, where the number of covariates can grow exponentially with the  
+    sample size. Variable selection is performed via penalized nonparametric  
+    maximum likelihood estimation, incorporating popular penalties  
+    such as lasso, adaptive lasso, SCAD, and MCP. The asymptotic properties  
+    of the proposed methods, including the oracle property, are discussed in  
+    Pak et al. <doi.org/10.48550/arXiv.2405.01275>.
+License: GPL (>= 2)
+LinkingTo: Rcpp, RcppArmadillo
+Imports: Rcpp (>= 1.0.13)
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2

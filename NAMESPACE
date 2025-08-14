@@ -1,0 +1,10 @@
+exportPattern("^[[:alpha:]]+")
+S3method(hdcoxreg, default)
+S3method(print, hdcoxreg)
+S3method(npcoxreg, default)
+S3method(print, npcoxreg)
+
+useDynLib(HiDimCens, .registration=TRUE)
+import(Rcpp)
+importFrom(Rcpp, evalCpp)
+importFrom("stats", "pnorm", "qnorm", "var", "stepfun")

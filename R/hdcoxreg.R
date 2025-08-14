@@ -1,0 +1,1 @@
+hdcoxreg <- function(...) UseMethod("hdcoxreg")

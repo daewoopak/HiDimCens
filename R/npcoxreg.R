@@ -1,0 +1,1 @@
+npcoxreg <- function(...) UseMethod("npcoxreg")
